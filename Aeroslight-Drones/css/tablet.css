@@ -1,0 +1,120 @@
+
+
+@media (min-width: 768px) and (max-width: 1024px) {
+  
+
+  .slider-container {
+    height: 70vh; 
+    margin-bottom: 15%;
+  }
+
+  .slider {
+    height: 300%; 
+  }
+
+  .slide {
+    height: 70vh; 
+    flex-direction: column; 
+    padding: 0 1rem;
+  }
+
+ 
+  .slide img {
+    max-width: 49%;
+    height: auto;
+  }
+
+  
+    .home-slider-3{
+    width: 40%!important;
+padding-top: 25rem;
+  }
+
+
+  .pagination {
+    right: 10px;
+  }
+
+  .dot {
+    height: 10px;
+    width: 10px;
+  }
+
+
+  .text-color-h1 {
+    font-size: 2.2rem;
+  }
+
+  .text-color-h2 {
+    font-size: 2.2rem !important;
+  }
+
+
+  .About-color {
+    font-size: 1rem;
+    line-height: 1.6;
+  }
+
+  .About-img {
+    width: 60% !important;
+    height: auto !important;
+    margin: 1rem auto;
+    display: block;
+  }
+
+
+  .product-card {
+    background: linear-gradient(320deg, rgba(47, 47, 47, 1) 24%, rgba(26, 42, 108, 1) 73%);
+    padding: 1rem;
+  }
+
+  
+  .Stores-card {
+    margin: 1rem 0;
+  }
+
+  .store-title {
+    font-size: 1.2rem;
+  }
+
+
+  .slider-container-yorum {
+    width: 95%;
+  }
+
+  .slider-yorum {
+    width: 100%;
+  }
+
+
+  .form-control {
+    font-size: 1rem;
+  }
+
+ 
+  footer ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 0;
+  }
+
+  .footer-genel ul li {
+    flex: 1 1 45%;
+    max-width: 45%;
+    padding: 0.5rem;
+  }
+
+  .footer-icon ul {
+    justify-content: center;
+  }
+
+  .footer-icon ul li {
+    font-size: 1.5rem;
+    padding: 0.8rem;
+  }
+   
+  nav ul li a {
+    padding: 1rem !important;
+  }
+}
